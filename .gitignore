@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .qodo/
 belajar/
+data/cari_*.csv
