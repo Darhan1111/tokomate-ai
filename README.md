@@ -73,3 +73,5 @@ Python 3.12 · Google Gen AI SDK (`google-genai`) · python-dotenv · Git/GitHub
 - [ ] Module 11–12 — RAG chatbot & tool-using agent
 - [ ] Module 13–14 — FastAPI backend & Cloud Run deployment
 - [ ] Module 15–20 — Monitoring, optimization, guardrails, system design
+
+Module 02: product data pipeline (in progress).
